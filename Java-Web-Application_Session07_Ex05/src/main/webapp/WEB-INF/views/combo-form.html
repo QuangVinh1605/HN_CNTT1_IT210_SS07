@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Siêu Combo</title>
+</head>
+<body>
+
+<h2>Tạo Siêu Combo</h2>
+
+<p style="color:red" th:text="${error}"></p>
+<p style="color:green" th:text="${success}"></p>
+
+<form action="/combo/add" method="post" enctype="multipart/form-data">
+
+    <h3>Chọn món (ít nhất 2):</h3>
+
+    <input type="checkbox" name="items" value="Phở"> Phở<br>
+    <input type="checkbox" name="items" value="Bún bò"> Bún bò<br>
+    <input type="checkbox" name="items" value="Trà sữa"> Trà sữa<br>
+    <input type="checkbox" name="items" value="Cơm tấm"> Cơm tấm<br>
+
+    <h3>Upload banner:</h3>
+    <input type="file" name="banner" required/>
+
+    <br><br>
+    <button type="submit">Tạo Combo</button>
+
+</form>
+
+</body>
+</html>
